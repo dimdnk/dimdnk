@@ -1,4 +1,4 @@
-## ☕ Dima Denisenko (Java Developer)
+## ☕ Dima Denisenko
 
 📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Java_Denisenko_Dmitry.pdf)
 
