@@ -1,6 +1,6 @@
 ## ☕ Dima Denisenko
 
-📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Java_Denisenko_Dmitry.pdf)
+📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Product_Engineer_Denisenko_Dmitry.pdf)
 
 ➡️ Software engineer first — Java, microservices, data and, lately, AI — but I care about what the code is *for*. I build platforms and tools that let other people ship faster and earn
 with them: multi-tenant SaaS, integration & ETL engines, and AI features over your own documents (RAG, conversational chat, tooling, dashboards) across local and hosted LLMs —
