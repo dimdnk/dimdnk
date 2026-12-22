@@ -11,9 +11,9 @@ I stay close to the real problem — getting working software in front of users 
 
 ---
 
-### 🚀 Current Focus: IQ Key Value
+### 🚀 Current Focus: iQ Key Value
 
-I'm building **[IQ Key Value](https://iqkv.com)** — an open-source (Apache 2.0) multi-tenant SaaS foundation designed to save small teams months of repetitive setup.
+I'm building **[iQ Key Value](https://iqkv.com)** — an open-source (Apache 2.0) multi-tenant SaaS foundation designed to save small teams months of repetitive setup.
 
 - **SaaS Core:** Hybrid tenancy, schema-per-tenant isolation, identity & SSO (OAuth2/OIDC), payments & subscriptions, feature gates & entitlements (`Spring Boot 4`, `React 19`, `Kubernetes`, Feature-Sliced Design)
 - **AI & Document Intelligence:** Production RAG with source citations, conversational chat over documents, tool/function calling, and dashboards using `Spring AI`, `pgvector`, and hybrid local/hosted LLMs — with deliberate focus on LLM cost optimization (retrieval over context stuffing, prompt caching, model routing)
