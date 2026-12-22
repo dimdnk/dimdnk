@@ -2,17 +2,32 @@
 
 📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Java_Denisenko_Dmitry.pdf)
 
-➡️ Results-driven Software Engineer with 6+ years of experience architecting, developing, and optimizing Java-based SaaS web applications, ETL pipelines, batch/stream processing flows, and
-API-driven integrations.
+➡️ Results-driven Software Engineer architecting, developing, and optimizing Java-based SaaS platforms, microservice systems, ETL pipelines, batch/stream processing flows, API-driven
+integrations, and AI features (RAG, conversational chat, tooling, dashboards) powered by Spring AI and a local LLM.
 
 ### ✴️ About Me:
 
 💼 Professional Summary
 
-- Senior Software Engineer skilled in **Java** 17+, **Spring** Framework ecosystem (Boot, Security, Data, Cloud, Batch, Mvc, WebFlux, etc),
+- Senior Software Engineer skilled in **Java** 25 (and 17+), **Spring** Framework ecosystem (Boot, Security, Data, Cloud, Batch, Mvc, WebFlux, AI, etc),
   **Apache Camel**, **PHP**, **Symfony**, **ReactJS**, **Adobe Commerce**, **Docker/Kubernetes**, **Linux** Servers, and **Cloud** Services.
+- Current focus: **full-stack SaaS** — a multi-tenant platform covering **identity & tenancy**, **payments & subscriptions**,
+  **feature gates & entitlements**, and **extensibility by design**.
+- Modern Java stack: **Java 25**, **Spring Boot 4**, **Spring Cloud Gateway**, **Spring AI 2.0**, **Spring Security** (OAuth2/OIDC), **MyBatis**, **Liquibase**.
+- **Integration, ETL & messaging** (established stack, still very much in use): **Apache Camel 4**, **Apache Kafka / Kafka Streams**, **RabbitMQ / JMS**, **Spring Batch**,
+  batch & stream processing, XQuery, plus REST/SOAP/sFTP integrations and **Mapstruct** mapping.
+- **AI & document intelligence**: **RAG** (semantic + keyword search with source citations), **conversational chat**, **tooling / function calling**, and
+  **dashboards** — on **Spring AI** with a **local LLM** and **pgvector**.
+- Frontend: **React 19**, **TypeScript**, **TanStack** (Query/Router), **Mantine**.
+- Delivery & quality: **Testcontainers**, **ArchUnit**, **JaCoCo**, **SonarQube**, **PMD**, **SpotBugs**, **Checkstyle**, **Playwright**, **Vitest**, **MSW**.
+- **DevOps hands-on** (actively applied and evolving): I own and optimize delivery pipelines end to end — **Docker Compose** locally,
+  **Jenkins / Drone CI / GitHub Actions** in CI, **Kubernetes** and **OpenShift** in production — with **GitOps**, **Helm**, **Traefik** and
+  **Prometheus + Grafana + Loki** observability.
+- **AI in the SDLC**: embedding **AI bots** into the development lifecycle — code review, issue/PR triage, docs and automation — to shorten feedback loops.
 - Domain expertise: **e-commerce, finance, retail, travel**.
 - IT consultant for global firms on **digital transformation** and **cloud** adoption.
+- **Client-facing delivery** (forward-deployed style, 2020–2023): **discovery** with stakeholders, **rapid prototyping**, **deploying into the customer's environment**,
+  and **stakeholder demos** — translating fuzzy business questions into working software.
 - Skilled in building and optimizing **SDLC, QA/Automation, and DevOps** processes.
 - Business-focused: adept at aligning tech solutions with strategic goals.
 - Active **open-source contributor** on **GitHub**.
@@ -21,6 +36,10 @@ API-driven integrations.
 
 I am focused on exploring AI technologies to enhance Java development workflows. Currently, working with agents, **Model Context Protocols** (MCP), and automation tools like **n8n**.
 Integrating copilots and platforms like **Claude Code** to boost productivity and streamline backend processes.
+I also embed **AI bots into the SDLC** — automated code review, issue/PR triage and release notes — so quality and feedback loops improve automatically.
+
+Beyond workflow tooling, I build AI features as products: retrieval-augmented generation with source citations, conversational chat over documents, tool/function calling, and dashboards.
+Documents are parsed with **Apache Tika**, embedded and indexed in **PostgreSQL + pgvector**, and served by a **local LLM** (Ollama) so data stays in-house — orchestrated with **Spring AI 2.0**.
 
 <hr>
 
@@ -36,6 +55,9 @@ Integrating copilots and platforms like **Claude Code** to boost productivity an
 - Designing and implementing various REST APIs using best practices like idempotence, security, content negotiation, HATEOAS, versioning, etc.
 - Experience with _Kubernetes, OpenShift_ environments, _AWS_ cloud services like _EC2, S3, Cloudfront, EKS, and Fargate_, and a capability with Google Cloud Run for multi-cloud.
 - Deep understanding and hands-on experience with microservice architecture (autonomy, deployability, load balancing, fault tolerance, monitoring, etc.);
+- Building **multi-tenant SaaS** end to end: tenant isolation, subscription billing, plan-based entitlements, and an extensible microservice scaffold;
+- Hands-on **AI engineering**: **Spring AI**, **Apache Tika**, **pgvector** and a **local LLM** — RAG, conversational chat, tooling and dashboards;
+- Modern front-end delivery with **React 19**, **TypeScript**, **TanStack** and **Mantine**;
 - Experience with _CI/CD_ (_Jenkins, GitLab pipelines, Drone CI, GitHub Actions_, etc.);
 - Team management skills:
   - Project coordination, guidance, planning, and tasks distribution;
@@ -53,10 +75,20 @@ Integrating copilots and platforms like **Claude Code** to boost productivity an
 - Migrated 20+ applications from legacy Kubernetes instances to OpenShift 4, improving system scalability and reducing server costs
 - Implemented containerization strategies with a variety of *Jenkinsfile*s, *Dockerfile*s, podman
 - Developed monitoring and logging systems with Prometheus+Grafana+Loki+Promtail
+- Worked directly with customer stakeholders (forward-deployed style): discovery sessions, requirement clarification, rapid prototyping,
+  deploying into the customer's environment, and demoing delivered features to non-technical audiences.
 
 **Founder and Technologist, iQ Key Value Foundation** (2021 - Present)
 
 - Leading the IQKV software platform and coordinating services that support full‑stack SaaS development and custom API integrations.
+- Building a **hybrid-tenancy SaaS boilerplate** with a microservice-first architecture: small, independently deployable services from day one.
+- **Identity & multi-tenancy**: sign-up/sign-in by link and via external IdP, isolated tenant workspaces provisioned in the background, invitations and roles.
+- **Payments & subscriptions**: several providers behind one layer (Stripe, Lemon Squeezy), plan catalog with trials, per-seat and subscription billing, idempotent webhooks, full subscription lifecycle.
+- **Feature gates & entitlements**: plan-based access at the API and UI, typed quotas and limits, one source of truth for what a customer may do.
+- **Extensibility**: a single service template so a new microservice can be added without rebuilding the platform.
+- **AI & document intelligence**: **Apache Tika** extraction, **Spring AI 2.0**, embeddings + **pgvector** (HNSW), and a **local LLM** (Ollama) — RAG, conversational chat, tooling and dashboards.
+- **Front end**: **React 19 + TypeScript + TanStack** (Query/Router) **+ Mantine**.
+- **Delivery**: Kubernetes / Helm, Docker, Traefik, Prometheus + Grafana + Loki, Drone CI, plus quality gates (ArchUnit, JaCoCo, SonarQube) and tests (Testcontainers, Playwright, Vitest).
 
 **Software Engineer, Amadeus IT Group SA** (2016 - 2021)
 
@@ -81,11 +113,20 @@ with RabbitMQ‑driven workflows and Redis‑backed caching to support betting e
 
 **PHP Developer, Magento** 2009 - 2011
 
-- Built and customized Magento 1 modules
+- Built and customized Magento 1 modules
 - Integrated third‑party APIs
 - Improved performance with caching, indexing, and DB tuning
 - Delivered responsive, accessible UX/UI
 - Added automated testing for reliability
+
+### 🚀 Selected Builds
+
+- [microservices-platform](https://github.com/IQKV/microservices-platform) — hybrid-tenancy **SaaS boilerplate**: microservice-first, multi-tenancy, billing, feature gates and observability.
+  Live demo: [demo.iqkv.com](https://demo.iqkv.com/)
+- [docintelligence-catalog-service](https://github.com/IQKV/docintelligence-catalog-service) — **document intelligence** service: Apache Tika extraction, local-LLM classification, embeddings + pgvector.
+- [foundation-ui-app](https://github.com/IQKV/foundation-ui-app) — **React 19 + TanStack + Mantine** front end.
+
+40+ public repositories on [GitHub](https://github.com/dimdnk).
 
 ### 💼 Skills
 
