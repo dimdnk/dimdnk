@@ -3,7 +3,7 @@
 📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Java_Denisenko_Dmitry.pdf)
 
 ➡️ Results-driven Software Engineer architecting, developing, and optimizing Java-based SaaS platforms, microservice systems, ETL pipelines, batch/stream processing flows, API-driven
-integrations, and AI features (RAG, conversational chat, tooling, dashboards) powered by Spring AI and a local LLM.
+integrations, and AI features (RAG, conversational chat, tooling, dashboards) built on Spring AI across local and hosted LLMs — engineered to stay cheap to run, not just capable.
 
 ### ✴️ About Me:
 
@@ -17,7 +17,8 @@ integrations, and AI features (RAG, conversational chat, tooling, dashboards) po
 - **Integration, ETL & messaging** (established stack, still very much in use): **Apache Camel 4**, **Apache Kafka / Kafka Streams**, **RabbitMQ / JMS**, **Spring Batch**,
   batch & stream processing, XQuery, plus REST/SOAP/sFTP integrations and **Mapstruct** mapping.
 - **AI & document intelligence**: **RAG** (semantic + keyword search with source citations), **conversational chat**, **tooling / function calling**, and
-  **dashboards** — on **Spring AI** with a **local LLM** and **pgvector**.
+  **dashboards** — on **Spring AI**, **pgvector** and a **hybrid** model setup: local models (**Qwen** via **Ollama**, **LlamaIndex**) wherever they suffice to save tokens,
+  hosted LLM APIs elsewhere — with token/cost optimization via a custom **harness**, curated **knowledge bases** and **code-graph indexing**, keeping the cached prefix clean and the context window lean.
 - Frontend: **React 19**, **TypeScript**, **TanStack** (Query/Router), **Mantine**.
 - Delivery & quality: **Testcontainers**, **ArchUnit**, **JaCoCo**, **SonarQube**, **PMD**, **SpotBugs**, **Checkstyle**, **Playwright**, **Vitest**, **MSW**.
 - **DevOps hands-on** (actively applied and evolving): I own and optimize delivery pipelines end to end — **Docker Compose** locally,
@@ -39,7 +40,8 @@ Integrating copilots and platforms like **Claude Code** to boost productivity an
 I also embed **AI bots into the SDLC** — automated code review, issue/PR triage and release notes — so quality and feedback loops improve automatically.
 
 Beyond workflow tooling, I build AI features as products: retrieval-augmented generation with source citations, conversational chat over documents, tool/function calling, and dashboards.
-Documents are parsed with **Apache Tika**, embedded and indexed in **PostgreSQL + pgvector**, and served by a **local LLM** (Ollama) so data stays in-house — orchestrated with **Spring AI 2.0**.
+Documents are parsed with **Apache Tika**, embedded and indexed in **PostgreSQL + pgvector**, and answered by whichever model fits — a **local LLM** (**Qwen** via **Ollama** / **LlamaIndex**) when it suffices, a hosted API when it doesn't — orchestrated with **Spring AI 2.0**.
+Token spend is a design constraint, not an afterthought: I retrieve instead of stuffing the window, keep the cached prefix cache-friendly, compact long histories, cap and clear tool outputs, isolate heavy work in subagents, and route the easy calls to cheaper or local models.
 
 <hr>
 
@@ -56,7 +58,7 @@ Documents are parsed with **Apache Tika**, embedded and indexed in **PostgreSQL 
 - Experience with _Kubernetes, OpenShift_ environments, _AWS_ cloud services like _EC2, S3, Cloudfront, EKS, and Fargate_, and a capability with Google Cloud Run for multi-cloud.
 - Deep understanding and hands-on experience with microservice architecture (autonomy, deployability, load balancing, fault tolerance, monitoring, etc.);
 - Building **multi-tenant SaaS** end to end: tenant isolation, subscription billing, plan-based entitlements, and an extensible microservice scaffold;
-- Hands-on **AI engineering**: **Spring AI**, **Apache Tika**, **pgvector** and a **local LLM** — RAG, conversational chat, tooling and dashboards;
+- Hands-on **AI engineering**: **Spring AI**, **Apache Tika**, **pgvector**, local (**Qwen**/**Ollama**/**LlamaIndex**) and hosted LLMs — RAG, conversational chat, tooling and dashboards, with deliberate **token/cost optimization** via a **harness**, **knowledge bases** and **code-graph indexing** — plus prompt caching, history compaction and model routing to keep API spend down;
 - Modern front-end delivery with **React 19**, **TypeScript**, **TanStack** and **Mantine**;
 - Experience with _CI/CD_ (_Jenkins, GitLab pipelines, Drone CI, GitHub Actions_, etc.);
 - Team management skills:
