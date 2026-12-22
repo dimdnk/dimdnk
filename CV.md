@@ -2,10 +2,15 @@
 
 📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Java_Denisenko_Dmitry.pdf)
 
-➡️ Results-driven Software Engineer architecting, developing, and optimizing Java-based SaaS platforms, microservice systems, ETL pipelines, batch/stream processing flows, API-driven
-integrations, and AI features (RAG, conversational chat, tooling, dashboards) built on Spring AI across local and hosted LLMs — engineered to stay cheap to run, not just capable.
+➡️ Software engineer first — Java, microservices, data and, lately, AI — but I care about what the code is *for*. I build platforms and tools that let other people ship faster and earn
+with them: multi-tenant SaaS, integration & ETL engines, and AI features over your own documents (RAG, conversational chat, tooling, dashboards) across local and hosted LLMs —
+engineered to stay cheap to run, not just capable.
 
 ### ✴️ About Me:
+
+I've been shipping production code since 2009 and never lost the itch. I like being close to the problem — talking to the people who'll actually use the thing, getting something real into
+their hands, then making it fast, reliable and cheap to run. And I like the other half too: a working tool that saves someone hours, or helps them make a living, is worth more than any
+architecture diagram. The engineering is the craft; the product it becomes is the point.
 
 💼 Professional Summary
 
@@ -69,6 +74,18 @@ Token spend is a design constraint, not an afterthought: I retrieve instead of s
 
 ### 🔖 Experience
 
+**Founder and Technologist, iQ Key Value Foundation** (2021 - Present)
+
+- Founded IQKV to hand small teams the boring-but-critical parts of a SaaS — identity, billing, entitlements, AI — so they can launch, and start earning, months sooner instead of rebuilding the same groundwork.
+- Building a **hybrid-tenancy SaaS boilerplate** with a microservice-first architecture: small, independently deployable services from day one.
+- **Identity & multi-tenancy**: sign-up/sign-in by link and via external IdP, isolated tenant workspaces provisioned in the background, invitations and roles.
+- **Payments & subscriptions**: several providers behind one layer (Stripe, Lemon Squeezy), plan catalog with trials, per-seat and subscription billing, idempotent webhooks, full subscription lifecycle.
+- **Feature gates & entitlements**: plan-based access at the API and UI, typed quotas and limits, one source of truth for what a customer may do.
+- **Extensibility**: a single service template so a new microservice can be added without rebuilding the platform.
+- **AI & document intelligence**: **Apache Tika** extraction, **Spring AI 2.0**, embeddings + **pgvector** (HNSW), and a **local LLM** (Ollama) — RAG, conversational chat, tooling and dashboards.
+- **Front end**: **React 19 + TypeScript + TanStack** (Query/Router) **+ Mantine**.
+- **Delivery**: Kubernetes / Helm, Docker, Traefik, Prometheus + Grafana + Loki, Drone CI, plus quality gates (ArchUnit, JaCoCo, SonarQube) and tests (Testcontainers, Playwright, Vitest).
+
 **Java Developer, DataArt Solutions, Inc.** (2021 - 2025)
 
 - I was working on implementing an ETL engine using Spring Boot 4, Apache Camel, Mapstruct, Kafka Streams, and Hibernate (+ Postgres).
@@ -79,18 +96,6 @@ Token spend is a design constraint, not an afterthought: I retrieve instead of s
 - Developed monitoring and logging systems with Prometheus+Grafana+Loki+Promtail
 - Worked directly with customer stakeholders (forward-deployed style): discovery sessions, requirement clarification, rapid prototyping,
   deploying into the customer's environment, and demoing delivered features to non-technical audiences.
-
-**Founder and Technologist, iQ Key Value Foundation** (2021 - Present)
-
-- Leading the IQKV software platform and coordinating services that support full‑stack SaaS development and custom API integrations.
-- Building a **hybrid-tenancy SaaS boilerplate** with a microservice-first architecture: small, independently deployable services from day one.
-- **Identity & multi-tenancy**: sign-up/sign-in by link and via external IdP, isolated tenant workspaces provisioned in the background, invitations and roles.
-- **Payments & subscriptions**: several providers behind one layer (Stripe, Lemon Squeezy), plan catalog with trials, per-seat and subscription billing, idempotent webhooks, full subscription lifecycle.
-- **Feature gates & entitlements**: plan-based access at the API and UI, typed quotas and limits, one source of truth for what a customer may do.
-- **Extensibility**: a single service template so a new microservice can be added without rebuilding the platform.
-- **AI & document intelligence**: **Apache Tika** extraction, **Spring AI 2.0**, embeddings + **pgvector** (HNSW), and a **local LLM** (Ollama) — RAG, conversational chat, tooling and dashboards.
-- **Front end**: **React 19 + TypeScript + TanStack** (Query/Router) **+ Mantine**.
-- **Delivery**: Kubernetes / Helm, Docker, Traefik, Prometheus + Grafana + Loki, Drone CI, plus quality gates (ArchUnit, JaCoCo, SonarQube) and tests (Testcontainers, Playwright, Vitest).
 
 **Software Engineer, Amadeus IT Group SA** (2016 - 2021)
 
