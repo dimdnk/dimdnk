@@ -17,6 +17,18 @@ I'm Dima, a **Product Engineer** with 17+ years of experience building backend s
 
 ---
 
+### 🤖 AI-Assisted Development
+
+I run an agentic SDLC where AI output passes the same gates as human work — speed comes from agents, safety from the gates, not from trusting the model.
+
+- **Contracts over prose specs:** interfaces, DB migrations and architectural rules live as code (OpenAPI, JSON Schema, ArchUnit) and are validated in CI instead of being restated in documents. Per-change intent stays lightweight (short spec + acceptance criteria) and is archived after merge, so specs don't multiply and drift apart.
+- **Blocking quality gates:** no merge on red CI — build, tests (Testcontainers, Playwright), ArchUnit architecture tests, SonarQube and coverage thresholds. AI review bots are an extra signal, never the gate.
+- **Human-in-the-loop:** architecture, API contracts, data model and security boundaries stay with humans; agents take the mechanical, verifiable work — refactors, boilerplate, tests, migrations, docs.
+- **Context as code:** `AGENTS.md` / rules and reusable skills are versioned and reviewed like any other artifact, keeping output consistent across the codebase.
+- **Measured, not felt:** PR cycle time, review iterations per PR, share merged without human fixups, and token/cost per accepted change.
+
+---
+
 ### 💻 Skills & Technologies
 
 - **Backend:** Java (17–25), Spring Boot 3/4, Spring Security (OAuth2/OIDC), Spring AI, Spring Batch, Hibernate/JPA, Apache Camel 4, PostgreSQL (+ pgvector), Elasticsearch, MongoDB, Redis, PHP 8+ (Symfony, Laravel)
