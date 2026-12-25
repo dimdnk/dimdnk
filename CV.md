@@ -2,131 +2,132 @@
 
 📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Product_Engineer_Denisenko_Dmitry.pdf)
 
-➡️ Software engineer first — Java, microservices, data and, lately, AI — but I care about what the code is _for_. I build platforms and tools that let other people ship faster and earn
-with them: multi-tenant SaaS, integration & ETL engines, and AI features over your own documents (RAG, conversational chat, tooling, dashboards) across local and hosted LLMs —
-engineered to stay cheap to run, not just capable.
+➡️ I am a software engineer who works with Java, microservices and data — and, more recently, AI. Still, what matters most to me is what the code is _for_. I build platforms and tools that help other people work faster and earn a living: multi-tenant SaaS, integration and ETL engines, and AI features for your own documents (RAG, chat, tools, dashboards), powered by both local and hosted LLMs. My aim is to keep them cheap to run, not merely powerful.
 
 ### ✴️ About Me:
 
-I've been shipping production code since 2009 and never lost the itch. I like being close to the problem — talking to the people who'll actually use the thing, getting something real into
-their hands, then making it fast, reliable and cheap to run. And I like the other half too: a working tool that saves someone hours, or helps them make a living, is worth more than any
-architecture diagram. The engineering is the craft; the product it becomes is the point.
+I have been writing production code since 2009, and I still enjoy it. Staying close to the problem matters to me: talking to the people who will actually use the product, putting something real in their hands, and then making it fast, reliable and cheap to run. A working tool that saves someone hours, or helps them earn a living, is worth more than any architecture diagram. Engineering is the craft; the finished product is the point.
 
 💼 Professional Summary
 
-- Senior Software Engineer skilled in **Java** 25 (and 17+), **Spring** Framework ecosystem (Boot, Security, Data, Cloud, Batch, Mvc, WebFlux, AI, etc),
-  **Apache Camel**, **PHP**, **Symfony**, **ReactJS**, **Adobe Commerce**, **Docker/Kubernetes**, **Linux** Servers, and **Cloud** Services.
-- Current focus: **full-stack SaaS** — a multi-tenant platform covering **identity & tenancy**, **payments & subscriptions**,
-  **feature gates & entitlements**, and **extensibility by design**.
+- Senior Software Engineer with strong skills in **Java** 25 (and 17+), the **Spring** Framework family (Boot, Security, Data, Cloud, Batch, MVC, WebFlux, AI, and more),
+  **Apache Camel**, **PHP**, **Symfony**, **ReactJS**, **Adobe Commerce**, **Docker/Kubernetes**, **Linux** servers, and **Cloud** services.
+- My current focus is **full-stack SaaS**: a multi-tenant platform with **identity and tenancy**, **payments and subscriptions**,
+  **feature gates and entitlements**, and easy **extension by design**.
 - Modern Java stack: **Java 25**, **Spring Boot 4**, **Spring Cloud Gateway**, **Spring AI 2.0**, **Spring Security** (OAuth2/OIDC), **MyBatis**, **Liquibase**.
-- **Integration, ETL & messaging** (established stack, still very much in use): **Apache Camel 4**, **Apache Kafka / Kafka Streams**, **RabbitMQ / JMS**, **Spring Batch**,
-  batch & stream processing, XQuery, plus REST/SOAP/sFTP integrations and **MapStruct** mapping.
-- **AI & document intelligence**: **RAG** (semantic + keyword search with source citations), **conversational chat**, **tooling / function calling**, and
-  **dashboards** — on **Spring AI**, **pgvector** and hybrid local/hosted models, with deliberate **token/cost optimization**.
+- **Integration, ETL and messaging** (a stack I have used for a long time and still use): **Apache Camel 4**, **Apache Kafka / Kafka Streams**, **RabbitMQ / JMS**, **Spring Batch**,
+  batch and stream processing, XQuery, REST/SOAP/sFTP integrations, and **MapStruct** mapping.
+- **AI and document intelligence**: **RAG** (semantic and keyword search with source citations), **chat**, **tools / function calling**, and
+  **dashboards** — on **Spring AI**, **pgvector**, and a mix of local and hosted models, with careful **token/cost optimization**.
 - Frontend: **React 19**, **TypeScript**, **TanStack** (Query/Router), **Mantine**.
-- Delivery & quality: **Testcontainers**, **ArchUnit**, **JaCoCo**, **SonarQube**, **PMD**, **SpotBugs**, **Checkstyle**, **Playwright**, **Vitest**, **MSW**.
-- **DevOps hands-on** (actively applied and evolving): I own and optimize delivery pipelines end to end — **Docker Compose** locally,
-  **Jenkins / Drone CI / GitHub Actions** in CI, **Kubernetes** and **OpenShift** in production — with **GitOps**, **Helm**, **Traefik** and
-  **Prometheus + Grafana + Loki** observability.
-- **AI in the SDLC**: embedding **AI bots** into the development lifecycle — code review, issue/PR triage, docs and automation — to shorten feedback loops.
+- Delivery and quality: **Testcontainers**, **ArchUnit**, **JaCoCo**, **SonarQube**, **PMD**, **SpotBugs**, **Checkstyle**, **Playwright**, **Vitest**, **MSW**.
+- **Hands-on DevOps** (used daily, still evolving): building and improving delivery pipelines from start to end —
+  **Docker Compose** locally, **Jenkins / Drone CI / GitHub Actions** in CI, **Kubernetes** and **OpenShift** in production — with **GitOps**, **Helm**, **Traefik**, and
+  **Prometheus + Grafana + Loki** for monitoring.
+- **AI in the SDLC**: embedding **AI bots** into the development process — code review, issue/PR sorting, docs and automation — to get feedback faster.
 - Domain expertise: **e-commerce, finance, retail, travel**.
-- IT consultant for global firms on **digital transformation** and **cloud** adoption.
-- **Client-facing delivery** (forward-deployed style, 2020–2023): **discovery** with stakeholders, **rapid prototyping**, **deploying into the customer's environment**,
-  and **stakeholder demos** — translating fuzzy business questions into working software.
-- Skilled in building and optimizing **SDLC, QA/Automation, and DevOps** processes.
-- Business-focused: adept at aligning tech solutions with strategic goals.
+- IT consultant for global companies on **digital transformation** and **cloud** adoption.
+- **Work directly with clients** (on-site style, 2020–2023): **discovery** with stakeholders, **fast prototyping**, **deployment into the customer's environment**,
+  and **demos** — turning unclear business questions into working software.
+- Skilled at building and improving **SDLC, QA/Automation and DevOps** processes.
+- Business-focused: connecting tech solutions with strategic goals.
 - Active **open-source contributor** on **GitHub**.
 
 🤖 AI & Workflow Innovation
 
-I am focused on exploring AI technologies to enhance Java development workflows. Currently, working with agents, **Model Context Protocols** (MCP), and automation tools like **n8n**.
-Integrating copilots and platforms like **Claude Code** to boost productivity and streamline backend processes.
-I also embed **AI bots into the SDLC** — automated code review, issue/PR triage and release notes — so quality and feedback loops improve automatically.
+I run an agentic SDLC in which AI output has to pass the same checks as human work. The speed comes from the agents; the safety comes from the checks, not from trusting the model.
 
-Beyond workflow tooling, I build AI features as products: retrieval-augmented generation with source citations, conversational chat over documents, tool/function calling, and dashboards — see the iQ Key Value experience below for the production implementation.
+- **Contracts over text specs:** interfaces, DB migrations, and architecture rules live as code (OpenAPI, JSON Schema, ArchUnit) and are checked in CI. We do not repeat them in documents. The plan for each change stays small (a short spec and acceptance criteria) and is filed away after merge, so specs do not grow and drift apart.
+- **Blocking quality gates:** nothing merges when CI is red — build, tests (Testcontainers, Playwright), ArchUnit architecture tests, SonarQube, and coverage limits. AI review bots give one more signal, but they are never the gate.
+- **Human-in-the-loop:** architecture, API contracts, the data model, and security limits stay with people. Agents do the boring, easy-to-check work — refactors, boilerplate, tests, migrations, docs.
+- **Context as code:** `AGENTS.md` files, rules, and reusable skills are stored in version control and reviewed like any other file. This keeps the output the same across the codebase.
+- **Measured, not felt:** PR cycle time, review rounds per PR, the share merged without human fixes, and token/cost per accepted change.
+- **Tooling:** agents and the **Model Context Protocol** (MCP), automation with **n8n**, and platforms like **Claude Code** — built into the SDLC for automatic code review, issue/PR sorting, and release notes, so feedback comes faster.
+
+Beyond workflow tools, I also build AI features as products: RAG with source citations, chat over documents, tool/function calling, and dashboards — see the iQ Key Value experience below for the real implementation.
 
 <hr>
 
-- Solid knowledge and hands-on experience in development for the _Java_ platform and related technologies;
-- Proficient knowledge of modern _PHP_, _JavaScript_, and popular JavaScript-based libraries and frameworks;
+- Good knowledge and hands-on experience with the _Java_ platform and related technologies;
+- Good knowledge of modern _PHP_, _JavaScript_, and popular JavaScript libraries and frameworks;
 - Experience with _Spring_, _Quarkus_, _Vaadin_, _Angular_, _Zend_, and other MVC frameworks;
-- Strong understanding of design patterns, OOP, and development methodologies;
-- Experienced in software architecture design and development planning, business analysis, and requirements definition;
-- Experience in gathering requirements, establishing development goals, and estimating tasks and projects;
+- Strong understanding of design patterns, OOP, and development methods;
+- Experienced in software architecture design, development planning, business analysis, and writing requirements;
+- Experience with collecting requirements, setting development goals, and estimating tasks and projects;
 - Experience with DB abstraction layers (_JDBC, Hibernate, JOOQ, + Liquibase, Flyway_) and messaging services (_Apache Kafka, RabbitMQ, JMS_), etc.;
 - Experience with different modules of _Spring Framework_ like _Web, Webflux, Batch, Data Couchbase, REST, Security, Spring Cloud (Task, Gateway, Config, Vault, Sleuth)_.
-- Working experience in building _ELT_ using _Spring Boot, Kafka Streams, Apache Camel 4, MapStruct, Commons HttpClient, ELK, Prometheus, Grafana_;
-- Designing and implementing various REST APIs using best practices like idempotence, security, content negotiation, HATEOAS, versioning, etc.
+- Experience building _ELT_ with _Spring Boot, Kafka Streams, Apache Camel 4, MapStruct, Commons HttpClient, ELK, Prometheus, Grafana_;
+- Designing and building REST APIs with good practices like idempotence, security, content negotiation, HATEOAS and versioning.
 - Experience with _Kubernetes, OpenShift_ environments, _AWS_ cloud services like _EC2, S3, Cloudfront, EKS, and Fargate_, and a capability with Google Cloud Run for multi-cloud.
-- Deep understanding and hands-on experience with microservice architecture (autonomy, deployability, load balancing, fault tolerance, monitoring, etc.);
-- Building **multi-tenant SaaS** end to end: tenant isolation, subscription billing, plan-based entitlements, and an extensible microservice scaffold;
-- Hands-on **AI engineering**: **Spring AI**, **Apache Tika**, **pgvector**, local (**Qwen**/**Ollama**/**LlamaIndex**) and hosted LLMs — RAG, conversational chat, tooling and dashboards;
-- Modern front-end delivery with **React 19**, **TypeScript**, **TanStack** and **Mantine**;
+- Strong understanding and hands-on experience with microservice architecture (autonomy, deployability, load balancing, fault tolerance, monitoring, etc.);
+- Building **multi-tenant SaaS** from start to end: tenant isolation, subscription billing, plan-based entitlements, and an easy-to-extend microservice base;
+- Hands-on **AI engineering**: **Spring AI**, **Apache Tika**, **pgvector**, local (**Qwen**/**Ollama**/**LlamaIndex**) and hosted LLMs — RAG, chat, tools, and dashboards;
+- Modern front-end work with **React 19**, **TypeScript**, **TanStack**, and **Mantine**;
 - Experience with _CI/CD_ (_Jenkins, GitLab pipelines, Drone CI, GitHub Actions_, etc.);
 - Team management skills:
-  - Project coordination, guidance, planning, and tasks distribution;
-  - Building development processes as a tech leader, code review, and code audit;
-  - Team motivation, assistance on team member technical growth;
-  - Following development methodology and processes (_Agile, Scrum, SAFe, Kanban_);
+  - Project coordination, guidance, planning, and job assignment;
+  - Building development processes as a tech lead, code review, and code audit;
+  - Team motivation and help with team members' technical growth;
+  - Following development methods and processes (_Agile, Scrum, SAFe, Kanban_);
 
 ### 🔖 Experience
 
 **Founder & Product Engineer, iQ Key Value Foundation** (2025 - Present)
 
-- Founded the **open-source** (**Apache 2.0**) Key Value initiative to hand small teams the boring-but-critical parts of a SaaS — identity, billing, entitlements, AI — so they can launch, and start earning, months sooner instead of rebuilding the same groundwork.
-- Building a **hybrid-tenancy SaaS boilerplate** with a microservice-first architecture: small, independently deployable services from day one.
-- **Identity & multi-tenancy**: sign-up/sign-in by link and via external IdP, isolated tenant workspaces provisioned in the background, invitations and roles.
-- **Payments & subscriptions**: several providers behind one layer (Stripe, Lemon Squeezy), plan catalog with trials, per-seat and subscription billing, idempotent webhooks, full subscription lifecycle.
-- **Feature gates & entitlements**: plan-based access at the API and UI, typed quotas and limits, one source of truth for what a customer may do.
-- **Extensibility**: a single service template so a new microservice can be added without rebuilding the platform.
-- **AI & document intelligence**: **Apache Tika** extraction, **Spring AI 2.0**, embeddings + **pgvector** (HNSW), and a **local LLM** (Ollama) — RAG, conversational chat, tooling and dashboards.
+- Founded the **open-source** (**Apache 2.0**) Key Value project, which gives small teams the boring but important parts of a SaaS — identity, billing, entitlements, AI — so they can launch and start earning sooner instead of building the same base again.
+- Building a **hybrid-tenancy SaaS boilerplate** with a microservice-first architecture: small services that can be deployed on their own from day one.
+- **Identity and multi-tenancy**: sign-up and sign-in by link and via an external IdP, separate tenant workspaces created in the background, invitations, and roles.
+- **Payments and subscriptions**: several providers behind one layer (Stripe, Lemon Squeezy), a plan catalog with trials, per-seat and subscription billing, idempotent webhooks, and the full subscription lifecycle.
+- **Feature gates and entitlements**: plan-based access in the API and UI, typed quotas and limits, and one single source of truth for what a customer can do.
+- **Extensibility**: one service template, so a new microservice can be added without rebuilding the platform.
+- **AI and document intelligence**: **Apache Tika** extraction, **Spring AI 2.0**, embeddings + **pgvector** (HNSW), and a **local LLM** (Ollama) — RAG, chat, tools, and dashboards.
 - **Front end**: **React 19 + TypeScript + TanStack** (Query/Router) **+ Mantine**.
 - **Delivery**: Kubernetes / Helm, Docker, Traefik, Prometheus + Grafana + Loki, Drone CI, plus quality gates (ArchUnit, JaCoCo, SonarQube) and tests (Testcontainers, Playwright, Vitest).
 - **Live demo**: [demo.iqkv.com](https://demo.iqkv.com).
 
 **Senior Software Engineer, DataArt Solutions, Inc.** (2021 - 2025)
 
-- Implemented an ETL engine using Spring Boot, Apache Camel, MapStruct, Kafka Streams, and Hibernate (+ Postgres).
-- Built an enterprise product information management (PIM) software that provides a single place to collect, manage, and enrich product information, create a product catalog, and distribute
+- Built an ETL engine with Spring Boot, Apache Camel, MapStruct, Kafka Streams and Hibernate (+ Postgres).
+- Built enterprise product information management (PIM) software that gives one place to collect, manage and improve product information, create a product catalog, and send
   it to sales and eCommerce channels.
-- Migrated 20+ applications from legacy Kubernetes instances to OpenShift 4, improving system scalability and reducing server costs.
-- Implemented containerization strategies with a variety of *Jenkinsfile*s, *Dockerfile*s, podman.
-- Developed monitoring and logging systems with Prometheus+Grafana+Loki+Promtail.
-- Worked directly with customer stakeholders (forward-deployed style): discovery sessions, requirement clarification, rapid prototyping,
-  deploying into the customer's environment, and demoing delivered features to non-technical audiences.
+- Moved 20+ applications from old Kubernetes clusters to OpenShift 4, improving scalability and cutting server costs.
+- Set up containerization with a variety of *Jenkinsfile*s, *Dockerfile*s and podman.
+- Built monitoring and logging with Prometheus+Grafana+Loki+Promtail.
+- Worked directly with customer stakeholders (on-site style): discovery sessions, clarifying requirements, fast prototyping,
+  deployment into the customer's environment, and demos of delivered features to non-technical people.
 
 **Software Engineer, Amadeus IT Group SA** (2016 - 2021)
 
-- Designed and developed an internal extract-transform-load tool that ran in batch mode to gather descriptive static content from different sources (like REST APIs, sFTP, SOAP servers),
-  transform it using XQuery, and finally load it to the third-party consumer.
-- Leading in the technical content of the system/functional/design specifications
-- Developing Java microservices using Spring Boot, Spring Cloud stack, Kafka, Couchbase, Kubernetes, and OpenShift.
+- Designed and built an internal extract-transform-load tool that ran in batch mode to collect descriptive static content from different sources (like REST APIs, sFTP, SOAP servers),
+  transform it with XQuery, and load it to the third-party consumer.
+- Led the technical content of the system, functional and design specifications.
+- Developed Java microservices with Spring Boot, the Spring Cloud stack, Kafka, Couchbase, Kubernetes and OpenShift.
 
 **Tech Lead/Founder, WellCart** (2012 - 2016)
 
-- Created open-source components for web applications to reduce overhead and shorten Zend Framework projects' lifecycle
-- Solved complex technical and architectural challenges across eCommerce applications, specializing in PHP, Doctrine ORM, and Zend Framework.
+- Created open-source components for web applications to reduce overhead and shorten the life of Zend Framework projects.
+- Solved complex technical and architectural challenges across eCommerce applications, specializing in PHP, Doctrine ORM and Zend Framework.
 
 **PHP Developer, Hypnotic Response** (2013 - 2015)
 
-- Delivered numerous full-stack, high-quality solutions across Slim, Symfony, Zend, and Ruby on Rails projects.
+- Delivered numerous full-stack, high-quality solutions across Slim, Symfony, Zend and Ruby on Rails projects.
 
 **Team Lead & PHP Developer, MSL** (2011 - 2012)
 
-Played a key role in launching the Evobet platform, delivering full-stack PHP/Zend services
-with RabbitMQ‑driven workflows and Redis-backed caching to support betting environments.
+Played a key role in launching the Evobet platform, building full-stack PHP/Zend services
+with RabbitMQ-driven workflows and Redis-backed caching to support betting environments.
 
 **PHP Developer, Magento** (2009 - 2011)
 
 - Built and customized Magento 1 modules.
-- Integrated third‑party APIs.
-- Improved performance with caching, indexing, and DB tuning.
+- Integrated third-party APIs.
+- Improved performance with caching, indexing and DB tuning.
 - Delivered responsive, accessible UX/UI.
 - Added automated testing for reliability.
 
 ### 🚀 Selected Builds
 
-- [microservices-platform](https://github.com/IQKV/microservices-platform) — hybrid-tenancy **SaaS boilerplate**: microservice-first, multi-tenancy, billing, feature gates and observability.
+- [microservices-platform](https://github.com/IQKV/microservices-platform) — hybrid-tenancy **SaaS boilerplate**: microservice-first, multi-tenancy, billing, feature gates, and monitoring.
   Live demo: [demo.iqkv.com](https://demo.iqkv.com/)
 - [docintelligence-catalog-service](https://github.com/IQKV/docintelligence-catalog-service) — **document intelligence** service: Apache Tika extraction, local-LLM classification, embeddings + pgvector.
 - [foundation-ui-app](https://github.com/IQKV/foundation-ui-app) — **React 19 + TanStack + Mantine** front end.
