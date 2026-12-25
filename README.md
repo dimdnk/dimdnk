@@ -19,14 +19,6 @@ You can try it at [demo.iqkv.com](https://demo.iqkv.com), or start from one of t
 
 ---
 
-### 🤖 AI-Assisted Development
-
-I run an agentic SDLC where AI output has to clear the same gates as human work — the speed comes from agents, the safety from the gates, not from trusting the model.
-
-Interfaces, DB migrations and architectural rules live as code (OpenAPI, JSON Schema, ArchUnit) and are checked in CI, so they can't quietly drift; the intent behind a change stays as a short spec plus acceptance criteria and gets archived once merged. Nothing lands on a red pipeline — build, tests (Testcontainers, Playwright), ArchUnit, SonarQube and coverage all block, and AI review bots are a bonus signal rather than the gate. Architecture, contracts, data model and security boundaries stay with humans, while agents take the mechanical, verifiable work: refactors, boilerplate, tests, migrations and docs. Prompts, rules and reusable skills are versioned in `AGENTS.md` like any other artifact, and I track the unglamorous numbers — PR cycle time, review rounds, share merged without human fixups, and token cost per accepted change.
-
----
-
 ### 💻 Skills & Technologies
 
 - **Backend:** Java (17–25), Spring Boot 3/4, Spring Security (OAuth2/OIDC), Spring AI, Spring Batch, Hibernate/JPA, Apache Camel 4, PostgreSQL (+ pgvector), Elasticsearch, MongoDB, Redis, PHP 8+ (Symfony, Laravel)
