@@ -46,6 +46,17 @@ I run an agentic SDLC in which AI output has to pass the same checks as human wo
 
 Beyond workflow tools, I also build AI features as products: RAG with source citations, chat over documents, tool/function calling, and dashboards — see the iQ Key Value experience below for the real implementation.
 
+### ⚙️ How I Work
+
+I work sequentially but fast — prototype quickly to surface real user needs and technical constraints, turn those into a clear specification and scope, then build the production system with validation, architectural integrity and long-term maintainability from the start.
+
+- Ship before the problem is defined — fill the gaps as they appear.
+- Think like a founder — own the outcome, not just the part.
+- Stay curious, especially where AI meets the product.
+- Test ideas instead of debating them.
+- Care about the details — performance, polish, and code that reads clearly.
+- Keep the user in view and work openly with the team.
+
 <hr>
 
 - Good knowledge and hands-on experience with the _Java_ platform and related technologies;
