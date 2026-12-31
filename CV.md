@@ -11,7 +11,7 @@ I have been writing production code since 2009, and I still enjoy it. Staying cl
 💼 Professional Summary
 
 - Senior Software Engineer with strong skills in **Java** 25 (and 17+), the **Spring** Framework family (Boot, Security, Data, Cloud, Batch, MVC, WebFlux, AI, and more),
-  **Apache Camel**, **PHP**, **Symfony**, **ReactJS**, **Adobe Commerce**, **Docker/Kubernetes**, **Linux** servers, and **Cloud** services.
+  **Apache Camel**, **Python**, **PHP**, **Symfony**, **ReactJS**, **Adobe Commerce**, **Docker/Kubernetes**, **Linux** servers, and **Cloud** services.
 - My current focus is **full-stack SaaS**: a multi-tenant platform with **identity and tenancy**, **payments and subscriptions**,
   **feature gates and entitlements**, and easy **extension by design**.
 - Modern Java stack: **Java 25**, **Spring Boot 4**, **Spring Cloud Gateway**, **Spring AI 2.0**, **Spring Security** (OAuth2/OIDC), **MyBatis**, **Liquibase**.
