@@ -2,14 +2,18 @@
 
 📑 [Download](https://github.com/dimdnk/dimdnk/raw/refs/heads/dev/CV_Product_Engineer_Denisenko_Dmitry.pdf)
 
-➡️ I am a software engineer who works with Java, microservices and data — and, more recently, AI. Still, what matters most to me is what the code is _for_. I build platforms and tools that help other people work faster and earn a living: multi-tenant SaaS, integration and ETL engines, and AI features for your own documents (RAG, chat, tools, dashboards), powered by both local and hosted LLMs. My aim is to keep them cheap to run, not merely powerful.
+➡️ I am a product engineer working with Java, microservices and data — and, more recently, AI. What holds my attention is what the code is _for_: I like to work out what is worth building, check that people want it, then build it and see how they actually use it. In practice that means platforms and tools that help other people work faster and earn a living: multi-tenant SaaS, integration and ETL engines, and AI over their own documents (RAG, chat, tools, dashboards), on both local and hosted LLMs. My aim is to keep them cheap to run, not merely powerful.
 
 ### ✴️ About Me:
 
-I have been writing production code since 2009, and I still enjoy it. Staying close to the problem matters to me: talking to the people who will actually use the product, putting something real in their hands, and then making it fast, reliable and cheap to run. A working tool that saves someone hours, or helps them earn a living, is worth more than any architecture diagram. Engineering is the craft; the finished product is the point.
+I have been writing production code since 2009, and I still enjoy it. I work on client products and my own, and I tend to handle the whole thing myself: work out the idea, check that people want it, build it, then watch how it is actually used. My strongest side is the path from idea to long life: flexible at the start with short iterations and prototypes, driven by specs and written documentation once an architecture settles — not ad-hoc — and then taken to enterprise quality and kept there for years. Staying close to the problem matters to me: talking to the people who will actually use the product, putting something real in their hands, and then making it fast, reliable and cheap to run. A working tool that saves someone hours, or helps them earn a living, is worth more than any architecture diagram. Engineering is the craft; the finished product is the point.
 
 💼 Professional Summary
 
+- **Product engineering, end to end**: I work out what to build, check there is demand before writing code, then build the backend, UI and infrastructure myself
+  and watch how it gets used. Solo or in a small team, in an agile process, with payment by fixed price, time and materials, or a monthly retainer.
+- **From prototype to enterprise quality**: flexible at the start — short iterations and prototypes — then, once the architecture settles, driven by specifications and
+  written documentation rather than ad-hoc decisions, and finally enterprise quality with long-term support.
 - Senior Software Engineer with strong skills in **Java** 25 (and 17+), the **Spring** Framework family (Boot, Security, Data, Cloud, Batch, MVC, WebFlux, AI, and more),
   **Apache Camel**, **Python**, **PHP**, **Symfony**, **ReactJS**, **Adobe Commerce**, **Docker/Kubernetes**, **Linux** servers, and **Cloud** services.
 - My current focus is **full-stack SaaS**: a multi-tenant platform with **identity and tenancy**, **payments and subscriptions**,
