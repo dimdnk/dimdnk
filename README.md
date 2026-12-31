@@ -21,8 +21,8 @@ You can try it at [demo.iqkv.com](https://demo.iqkv.com), or start from one of t
 
 ### 💻 Skills & Technologies
 
-- **Backend:** Java (17–25), Spring Boot 3/4, Spring Security (OAuth2/OIDC), Spring AI, Spring Batch, Hibernate/JPA, Apache Camel 4, PostgreSQL (+ pgvector), Elasticsearch, MongoDB, Redis, PHP 8+ (Symfony, Laravel)
-- **Frontend:** TypeScript, React 19, TanStack (Query/Router), Mantine, MUI, Angular 13+, Vitest, Cypress, Playwright
+- **Backend:** Java (17–25), Spring Boot 3/4, Spring Security (OAuth2/OIDC), Spring AI, Spring Batch, Hibernate/JPA, Apache Camel 4, Python, PostgreSQL (+ pgvector), Elasticsearch, MongoDB, Redis, PHP 8+ (Symfony, Laravel)
+- **Frontend:** TypeScript, React 19, TanStack (Query/Router), Next, Mantine, MUI, Angular 13+, Vitest, Cypress, Playwright
 - **Data & Messaging:** Kafka (Avro, Kafka Streams), RabbitMQ, REST, SOAP, Saga / Event Sourcing
 - **Cloud & DevOps:** Kubernetes, OpenShift, Docker, Helm, AWS, Google Cloud Run, GitHub Actions, GitLab CI, Jenkins, Drone CI, Flyway/Liquibase, Traefik
 - **Observability & Quality:** Prometheus, Grafana, Loki, ELK Stack, JUnit 5, Testcontainers, WireMock, ArchUnit, SonarQube
